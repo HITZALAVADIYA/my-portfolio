@@ -687,6 +687,26 @@
             display: contents;
         }
 
+        @media (max-width: 1024px) {
+            .skills-body {
+                justify-content: center;
+                column-gap: 12px;
+                row-gap: 16px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .skills-row .card,
+            .skills-row .card:hover {
+                width: 155px;
+                height: 140px;
+            }
+
+            .skills-body .page-title {
+                font-size: 1.15rem;
+            }
+        }
+
         .skills-body .page-title {
             width: 100%;
             text-align: left;
@@ -1842,6 +1862,12 @@
                 padding: 28px 20px 32px !important;
             }
 
+            .skills-body .page-title {
+                font-size: 1.35rem;
+                letter-spacing: 1px;
+                margin: 14px 0 8px;
+            }
+
             .skills-body {
                 display: block;
             }
@@ -1881,14 +1907,14 @@
             }
 
             .skills-row .card {
-                width: 180px;
-                height: 150px;
+                width: 170px;
+                height: 148px;
                 scroll-snap-align: start;
                 overflow: hidden;
             }
 
             .skills-row .card:hover {
-                width: 180px;
+                width: 170px;
             }
 
             .skills-body .card .circle::before {
@@ -2282,7 +2308,6 @@
                                 decoding="async" alt="C & C++ icon">
                         </div>
 
-                        <div class="line-break"></div>
 
                         <!-- JavaScript -->
                         <div class="card">
@@ -2304,6 +2329,8 @@
                             <img src="Glowing Product Card/icon/JavaScript.png" class="product_img" loading="lazy"
                                 decoding="async" alt="JavaScript icon">
                         </div>
+
+                        <div class="line-break"></div>
 
                         <!-- Python -->
                         <div class="card">
@@ -2362,7 +2389,7 @@
                                     <div class="skill-bar">
                                         <div class="skill-fill" style="width:65%"></div>
                                     </div>
-                                    <strong>65%</strong>
+                                    <strong>70%</strong>
                                 </div>
                                 <p>I learned Flutter basics, widgets, layouts, navigation, and building responsive
                                     mobile apps.</p>
@@ -2371,6 +2398,193 @@
                                 decoding="async" alt="Flutter logo">
                         </div>
 
+                        <!-- Dart -->
+                        <div class="card">
+                            <div class="circle" style="--clr: #0175c2">
+                                <img src="Glowing Product Card/icon/dart.webp" class="logo" loading="lazy"
+                                    decoding="async" alt="Dart">
+                            </div>
+                            <div class="content">
+                                <h2>Dart</h2>
+                                <div class="skill-level">
+                                    <span>App Development</span>
+                                    <div class="skill-bar">
+                                        <div class="skill-fill" style="width:75%"></div>
+                                    </div>
+                                    <strong>75%</strong>
+                                </div>
+                                <p>Strong foundation in Dart programming, async/await, state management, and clean app
+                                    architecture for Flutter.</p>
+                            </div>
+                            <img src="Glowing Product Card/icon/dart.webp" class="product_img" loading="lazy"
+                                decoding="async" alt="Dart logo">
+                        </div>
+
+                        <!-- Android Development -->
+                        <div class="card">
+                            <div class="circle" style="--clr: #3ddc84">
+                                <img src="Glowing Product Card/icon/Android.png" class="logo" loading="lazy"
+                                    decoding="async" alt="Android Development">
+                            </div>
+                            <div class="content">
+                                <h2>Android Development</h2>
+                                <div class="skill-level">
+                                    <span>Mobile</span>
+                                    <div class="skill-bar">
+                                        <div class="skill-fill" style="width:80%"></div>
+                                    </div>
+                                    <strong>85%</strong>
+                                </div>
+                                <p>Experience building, testing, and optimizing native-grade Android apps for Android
+                                    10 to 15 with Play Store readiness.</p>
+                            </div>
+                            <img src="Glowing Product Card/icon/Android 3D.png" class="product_img" loading="lazy"
+                                decoding="async" alt="Android logo">
+                        </div>
+
+                        <!-- media_kit -->
+                        <div class="card">
+                            <div class="circle" style="--clr: #02569b">
+                                <img src="https://cdn.simpleicons.org/flutter/02569B" class="logo" loading="lazy"
+                                    decoding="async" alt="media_kit"
+                                    onerror="this.src='Glowing Product Card/icon/flutter.webp'">
+                            </div>
+                            <div class="content">
+                                <h2>media_kit</h2>
+                                <div class="skill-level">
+                                    <span>Media Playback</span>
+                                    <div class="skill-bar">
+                                        <div class="skill-fill" style="width:85%"></div>
+                                    </div>
+                                    <strong>80%</strong>
+                                </div>
+                                <p>Built high-performance video and audio players in Flutter using media_kit with
+                                    hardware decoding and custom controls.</p>
+                            </div>
+                            <img src="Glowing Product Card/icon/flutter.webp" class="product_img" loading="lazy"
+                                decoding="async" alt="media_kit logo">
+                        </div>
+
+                        <div class="line-break"></div>
+
+                        <!-- libmpv -->
+                        <div class="card">
+                            <div class="circle" style="--clr: #6c3483">
+                                <img src="Glowing Product Card/icon/libmpv.png" class="logo" loading="lazy"
+                                    decoding="async" alt="libmpv">
+                            </div>
+                            <div class="content">
+                                <h2>libmpv</h2>
+                                <div class="skill-level">
+                                    <span>Media Engine</span>
+                                    <div class="skill-bar">
+                                        <div class="skill-fill" style="width:80%"></div>
+                                    </div>
+                                    <strong>70%</strong>
+                                </div>
+                                <p>Integrated libmpv for hardware-accelerated (HW+) playback, subtitle customization,
+                                    and smooth media rendering.</p>
+                            </div>
+                            <img src="Glowing Product Card/icon/libmpv.png" class="product_img" loading="lazy"
+                                decoding="async" alt="libmpv logo">
+                        </div>
+
+
+                    </div>
+                </div>
+
+                <div class="skills-group">
+                    <h1 class="page-title">Monetization & Backend Services 🚀</h1>
+                    <div class="skills-row">
+
+                        <!-- Google AdMob -->
+                        <div class="card">
+                            <div class="circle" style="--clr: #ea4335">
+                                <img src="Glowing Product Card/icon/Google AdMob.webp" class="logo" loading="lazy"
+                                    decoding="async" alt="Google AdMob"
+                                    style="width: 56px; height: 56px; max-width: none; max-height: none;">
+                            </div>
+                            <div class="content">
+                                <h2>Google AdMob</h2>
+                                <div class="skill-level">
+                                    <span>Monetization</span>
+                                    <div class="skill-bar">
+                                        <div class="skill-fill" style="width:85%"></div>
+                                    </div>
+                                    <strong>85%</strong>
+                                </div>
+                                <p>Integrated native, banner, and App Open ads in Android apps with clean UX and
+                                    policy-compliant placement.</p>
+                            </div>
+                            <img src="Glowing Product Card/icon/Google AdMob.webp" class="product_img"
+                                loading="lazy" decoding="async" alt="Google AdMob logo">
+                        </div>
+
+                        <!-- Firebase Analytics -->
+                        <div class="card">
+                            <div class="circle" style="--clr: #ffca28">
+                                <img src="Glowing Product Card/icon/google-firebase.png" class="logo" loading="lazy"
+                                    decoding="async" alt="Firebase Analytics">
+                            </div>
+                            <div class="content">
+                                <h2>Firebase Analytics</h2>
+                                <div class="skill-level">
+                                    <span>Analytics</span>
+                                    <div class="skill-bar">
+                                        <div class="skill-fill" style="width:85%"></div>
+                                    </div>
+                                    <strong>80</strong>
+                                </div>
+                                <p>Tracked user engagement, screen flows, and custom events using Firebase Analytics for
+                                    data-driven app improvements.</p>
+                            </div>
+                            <img src="Glowing Product Card/icon/google-firebase.png" class="product_img" loading="lazy"
+                                decoding="async" alt="Firebase Analytics logo">
+                        </div>
+
+                        <!-- Firebase Crashlytics -->
+                        <div class="card">
+                            <div class="circle" style="--clr: #f57c00">
+                                <img src="Glowing Product Card/icon/Firebase Crashlytics.png" class="logo" loading="lazy"
+                                    decoding="async" alt="Firebase Crashlytics">
+                            </div>
+                            <div class="content">
+                                <h2>Firebase Crashlytics</h2>
+                                <div class="skill-level">
+                                    <span>Stability</span>
+                                    <div class="skill-bar">
+                                        <div class="skill-fill" style="width:85%"></div>
+                                    </div>
+                                    <strong>75%</strong>
+                                </div>
+                                <p>Monitored real-time crash reports, stack traces, and app stability across Android
+                                    devices with Firebase Crashlytics.</p>
+                            </div>
+                            <img src="Glowing Product Card/icon/Firebase Crashlytics.png" class="product_img" loading="lazy"
+                                decoding="async" alt="Firebase Crashlytics logo">
+                        </div>
+
+                        <!-- UMP Consent -->
+                        <div class="card">
+                            <div class="circle" style="--clr: #4285f4">
+                                <img src="Glowing Product Card/icon/UMP Consent.png" class="logo" loading="lazy"
+                                    decoding="async" alt="UMP Consent">
+                            </div>
+                            <div class="content">
+                                <h2>UMP Consent</h2>
+                                <div class="skill-level">
+                                    <span>Privacy & Compliance</span>
+                                    <div class="skill-bar">
+                                        <div class="skill-fill" style="width:80%"></div>
+                                    </div>
+                                    <strong>70%</strong>
+                                </div>
+                                <p>Implemented Google User Messaging Platform (UMP) for GDPR-compliant user consent and
+                                    personalized ad management.</p>
+                            </div>
+                            <img src="Glowing Product Card/icon/UMP Consent3D.png" class="product_img" loading="lazy"
+                                decoding="async" alt="UMP Consent logo">
+                        </div>
 
                     </div>
                 </div>
@@ -2547,43 +2761,6 @@
                                 onerror="this.src='https://via.placeholder.com/300/bae6fd/0369a1?text=Portfolio'"></div>
                     </div>
 
-                    <!-- Slide 2: Booky -->
-                    <div class="swiper-slide">
-                        <div class="slide-content">
-                            <div class="info">
-                                <span class="slide-tag">#Development</span>
-                                <h2>Booky - Stationery Website</h2>
-                                <p>Booky is a dynamic stationery website built using PHP, JavaScript, and SQL. It allows
-                                    users to browse and purchase stationery products with a smooth and user-friendly
-                                    interface, featuring responsive design and efficient database management.</p>
-                            </div>
-                            <div class="price">Web Project</div>
-                            <div class="action-buttons">
-                                <button class="explore-btn" type="button" data-preview-message="Preview not available">
-                                    <span>View Project</span>
-                                    <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
-                                        <path
-                                            d="M7 3H4.8C3.81 3 3 3.81 3 4.8V13.2C3 14.19 3.81 15 4.8 15H13.2C14.19 15 15 14.19 15 13.2V11"
-                                            stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
-                                            stroke-linejoin="round" />
-                                        <path d="M10 3H15V8M15 3L8.5 9.5" stroke="currentColor" stroke-width="1.6"
-                                            stroke-linecap="round" stroke-linejoin="round" />
-                                    </svg>
-                                </button>
-                                <button class="detail-btn" type="button" data-detail-title="Booky - Stationery Website"
-                                    data-detail-description="Booky is a complete stationery website designed to make product browsing and purchasing simple, smooth, and user-friendly. Built with PHP, JavaScript, and SQL, it combines strong backend functionality with a clean shopping experience.||The platform allows users to explore stationery categories, view product details, and place orders through an organized and responsive interface. Special attention was given to usability so customers can move through the site comfortably on different screen sizes.||On the technical side, the project demonstrates database integration, dynamic content handling, and structured product management. It reflects my ability to build practical web solutions that connect design, logic, and user needs effectively.">
-                                    <span>See Details</span>
-                                </button>
-                            </div>
-                        </div>
-                        <div class="slide-img"><img src="Blur-Slider-main/icons/img2.png" alt="Booky" loading="lazy"
-                                decoding="async"
-                                onerror="this.src='https://via.placeholder.com/300/bae6fd/0369a1?text=Booky'"></div>
-                        <div class="slide-img-blur"><img src="Blur-Slider-main/icons/img2.png" alt="" loading="lazy"
-                                decoding="async"
-                                onerror="this.src='https://via.placeholder.com/300/bae6fd/0369a1?text=Booky'"></div>
-                    </div>
-
                     <!-- Slide 3: Nexora -->
                     <div class="swiper-slide">
                         <div class="slide-content">
@@ -2620,6 +2797,43 @@
                         <div class="slide-img-blur"><img src="Blur-Slider-main/icons/img4.png" alt="" loading="lazy"
                                 decoding="async"
                                 onerror="this.src='https://via.placeholder.com/300/bae6fd/0369a1?text=Nexora'"></div>
+                    </div>
+
+                    <!-- Slide: Hit's Player -->
+                    <div class="swiper-slide">
+                        <div class="slide-content">
+                            <div class="info">
+                                <span class="slide-tag">#App Development</span>
+                                <h2>Hit's Player</h2>
+                                <p>A fast, beautiful offline video and audio player for Android, built with Flutter.
+                                    Designed around a modern liquid glass dark theme and clean neumorphic light theme,
+                                    it delivers smooth hardware-accelerated playback.</p>
+                            </div>
+                            <div class="price">Flutter Android App</div>
+                            <div class="action-buttons">
+                                <button class="explore-btn" type="button"
+                                    data-link="https://play.google.com/store/apps/details?id=com.hits.playerapp&pcampaignid=web_share"
+                                    data-link-target="_blank">
+                                    <span>View App</span>
+                                    <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true">
+                                        <path fill="#4285F4" d="M3.609 1.814L13.792 12 3.61 22.186a1.75 1.75 0 0 1-.61-1.335V3.149c0-.517.224-.998.609-1.335z"/>
+                                        <path fill="#34A853" d="M16.372 9.19L13.792 12 3.609 1.814c.3-.17.64-.26.984-.26.36 0 .71.1 1.031.293L16.372 9.19z"/>
+                                        <path fill="#FBBC05" d="M20.12 11.253l-3.748 2.163L13.792 12l2.58-2.81 3.748 2.163c.67.387.67 1.353 0 1.74z" transform="translate(0 -0.1)"/>
+                                        <path fill="#EA4335" d="M13.792 12l2.58 2.81-10.748 6.205c-.32.193-.67.293-1.031.293-.344 0-.684-.09-.984-.26L13.792 12z"/>
+                                    </svg>
+                                </button>
+                                <button class="detail-btn" type="button" data-detail-title="Hit's Player"
+                                    data-detail-description="A fast, modern, offline media player for Android, built with Flutter and libmpv (media_kit). Play all your local videos, reels and music in one sleek app.||Key Features:||🎬 Video Player — Smooth playback with hardware-accelerated decoding. Includes gesture controls (brightness, volume, seek), playback speed control, auto-next and resume from last position.||📱 Short Videos / Reels Mode — Swipe vertically through your short videos with instant preloading. Double-tap to like, tap to pause or play, and use the dedicated Favorite Reels tab. Automatically resumes where you left off.||🎵 Music & Audio Player — Browse and play local audio tracks and folders with background playback, notification and lock-screen controls, a mini-player and an audio equalizer.||📂 Smart Library & Folder Browser — Automatically scans your device for videos and audio, organizes them by folder, and lets you search by title, format or folder name.||💬 Subtitles & Customization — Load subtitles and customize text color, background style (Box, Shadow or None), size and delay.||🎨 Dual Theme Design — Dark Mode: Modern liquid glass translucent UI. Light Mode: Clean 3D neumorphic UI.||🔒 Privacy-First & Offline — Plays your media directly from your device. No account required and no location tracking.||Tech Stack: Flutter · Dart · media_kit · libmpv · Firebase · AdMob||Links: [Privacy Policy](https://sites.google.com/view/hitsplayer/home)">
+                                    <span>See Details</span>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="slide-img"><img src="Blur-Slider-main/icons/Hitsplayer.png" alt="Hit's Player" loading="lazy"
+                                decoding="async"
+                                onerror="this.src='https://via.placeholder.com/300/bae6fd/0369a1?text=Hits+Player'"></div>
+                        <div class="slide-img-blur"><img src="Blur-Slider-main/icons/Hitsplayer.png" alt="" loading="lazy"
+                                decoding="async"
+                                onerror="this.src='https://via.placeholder.com/300/bae6fd/0369a1?text=Hits+Player'"></div>
                     </div>
 
                     <!-- Slide 4: image to svg -->
@@ -3040,7 +3254,23 @@
             detailContent.innerHTML = '';
             description.split('||').map(p => p.trim()).filter(Boolean).forEach(p => {
                 const el = document.createElement('p');
-                el.textContent = p;
+                const linkMatch = p.match(/\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/);
+                if (linkMatch) {
+                    const before = p.slice(0, linkMatch.index);
+                    const after = p.slice(linkMatch.index + linkMatch[0].length);
+                    if (before) el.appendChild(document.createTextNode(before));
+                    const a = document.createElement('a');
+                    a.href = linkMatch[2];
+                    a.textContent = linkMatch[1];
+                    a.target = '_blank';
+                    a.rel = 'noopener noreferrer';
+                    a.style.color = '#60a5fa';
+                    a.style.textDecoration = 'underline';
+                    el.appendChild(a);
+                    if (after) el.appendChild(document.createTextNode(after));
+                } else {
+                    el.textContent = p;
+                }
                 detailContent.appendChild(el);
             });
             detailModal.classList.add('is-open');
